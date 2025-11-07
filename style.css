@@ -1,0 +1,174 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.Main_containor {
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4) url(Assets/Bg_image.jpeg);
+  background-blend-mode: darken;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+
+
+
+.drop {
+  margin-top: 1rem;
+}
+
+.logo {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+  letter-spacing: 4px;
+}
+
+
+.content {
+  height: 500px;
+}
+
+
+.firstLine {
+  height: 35px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  color: rgb(230, 119, 45);
+}
+
+
+.secondLine {
+  font-size: 4rem;
+  color: white;
+  letter-spacing: 5px;
+}
+
+.secondLine span {
+  color: rgb(230, 119, 45);
+}
+
+
+.thirdLine {
+  padding-bottom: 1.2rem;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.btn-1 {
+  width: 8rem;
+  border: none;
+  font-weight: 600;
+  color: white;
+  padding: 8px;
+  background-color: rgba(230, 119, 45);
+
+}
+
+.btn-2 {
+  width: 8rem;
+  color: white;
+  font-weight: 600;
+  border-color: white;
+  padding: 8px;
+  background-color: transparent;
+}
+
+
+.home {
+  color: rgb(230, 119, 45) !important;
+
+}
+
+.btn-1:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  transition: all ease-in-out 0.4s;
+
+}
+
+.search-icon {
+  display: none;
+}
+
+
+
+@media (min-width: 320px) and (max-width: 576px) {
+  .Main_containor {
+    width: auto;
+    height: auto;
+  }
+
+  .unorderList {
+    height: 450px;
+    width: 200px !important;
+    display: flex !important;
+    align-items: center;
+    background: linear-gradient(to right bottom, rgb(95, 92, 92), rgb(231, 166, 91));
+    border-radius: 20px;
+
+
+  }
+
+  .drop {
+    /* background-color: aquamarine; */
+    display: flex;
+    justify-content: flex-end !important;
+
+  }
+
+  .logo {
+    width: 80% !important;
+    padding-left: 0% !important;
+    /* background-color: aqua; */
+    display: inline-block;
+    flex-wrap: nowrap;
+    margin-right: 10%;
+  }
+
+
+  .home {
+    color: black !important;
+  }
+
+
+  .firstLine {
+    font-size: 2rem;
+  }
+
+  .secondLine {
+    font-size: 2.5rem;
+  }
+
+  .thirdLine {
+    font-size: 1rem;
+  }
+
+  .icon {
+    display: none;
+  }
+
+  .search-icon {
+    display: inline-block;
+    width: 70%;
+    padding-left: 60%;
+    /* background-color: bisque; */
+
+  }
+
+
+
+
+
+
+
+
+
+
+
+}
